@@ -3,7 +3,7 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31rcjrqdqdyd6xbxzbawwzz7hv7i&cover_image=true&theme=natemoo-re&show_offline=false&background_color=ffffff&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false">
   </a>
   <p align="center">
-    ✧ㅤ<a href="https://decomytree.net/vi/t/GLS2xM">˖໒꒱</a> ㅤ
+    ✧ㅤ<a href="https://decomytree.net/vi/t/GLS2xM">˖ଳ</a> ㅤ
     <a href="https://ka1.atabook.org/?page=1">ྀིྀི໒꒱</a>ㅤ
     <a href="https://guns.lol/ka1kuygem">♬</a>ㅤ
   </a>
